@@ -1,0 +1,23 @@
+{
+  "name": "sweetestjen-website",
+  "description": "sweetestjen's personal website",
+  "homepage": "https://github.com/sweetestjen/sweetestjen-website#readme",
+  "bugs": {
+    "url": "https://github.com/sweetestjen/sweetestjen-website/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sweetestjen/sweetestjen-website.git"
+  },
+  "author": "sweetestjen",
+  "scripts": {
+    "build": "sass ./src/css/main.scss ./public/css/main.css --no-source-map --style=compressed",
+    "dev": "sass ./src/css/main.scss ./public/css/main.css --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true
+  }
+}
